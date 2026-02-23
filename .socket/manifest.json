@@ -1,0 +1,51 @@
+{
+  "patches": {
+    "pkg:npm/underscore@1.11.0": {
+      "uuid": "5c09ca67-5ef7-4ae7-946a-0fc81ac98385",
+      "exportedAt": "Wed, 18 Feb 2026 22:45:11 GMT",
+      "files": {
+        "package/amd/template.js": {
+          "beforeHash": "4e206cdc06be13d0a8be40bc8a362e97be6f9ad555dc9f9d76f0ed0039497773",
+          "afterHash": "224525bafd18e969d7f4a5d3a79ba3c9315ecbef2924fce80d822873b2449862"
+        },
+        "package/cjs/template.js": {
+          "beforeHash": "480768ec1e4cdcef8ee6fd6eed24f2281f4713960f8b908beb1e77caece73687",
+          "afterHash": "29c59ec0590c13d39fb639ab904cf59f6f6f96100678f9ebe6b83ee5ade0e5a9"
+        },
+        "package/modules/template.js": {
+          "beforeHash": "673c641dbf63147dc47a72f2bd81d7ec00e6d4b6907f80d9bfa9a24bed188f26",
+          "afterHash": "e674879114d1378cc99eed1edf3ae8f43c2c73f5d221181cbf3bce86ff616ab2"
+        },
+        "package/underscore-esm-min.js": {
+          "beforeHash": "97f59d92306ce1137b54fb534f424ad51de9861f97a88a6031282eba7cfce269",
+          "afterHash": "22b0a7a8fbc89d7da52b66a6053a1f71d41038e3b11c63630047d5294b70fcd6"
+        },
+        "package/underscore-esm.js": {
+          "beforeHash": "c9ca66b098af695c19a20aa683961731fd8c762917a0b87eabeb502913b897dc",
+          "afterHash": "eaaed60b8053d3213df4f5638a7c7458ba32d9063f7060f2aedcb1c6be6b01a4"
+        },
+        "package/underscore-min.js": {
+          "beforeHash": "3d346412ac86bdfd49f77201e17022af0da4ac6726a119eb4efe4a8922438efd",
+          "afterHash": "f82c4439c3dcef1f87a50589b2686c470fdfc365323240c9c208ae9fe08ecc79"
+        },
+        "package/underscore.js": {
+          "beforeHash": "fda2b158c0b821bf1930321613857521bf59d22f9b97065cafb1d0072064311b",
+          "afterHash": "f76baafd0287de4d6c755c1f9199faf7d02e0847439bc51be34f1928cb1971de"
+        }
+      },
+      "vulnerabilities": {
+        "GHSA-cf4h-3jhx-xvhq": {
+          "cves": [
+            "CVE-2021-23358"
+          ],
+          "summary": "Arbitrary Code Execution in underscore",
+          "severity": "CRITICAL",
+          "description": "The package `underscore` from 1.13.0-0 and before 1.13.0-2, from 1.3.2 and before 1.12.1 are vulnerable to Arbitrary Code Execution via the template function, particularly when a variable property is passed as an argument as it is not sanitized."
+        }
+      },
+      "description": "",
+      "license": "MIT",
+      "tier": "free"
+    }
+  }
+}
